@@ -18,7 +18,7 @@ export function PhoneStage({
   height: number;
   dots?: boolean;
   /** Soft background tint, matching the app's object colours. */
-  tone?: "plan" | "ask" | "people" | "jean";
+  tone?: "plan";
   priority?: boolean;
 }) {
   return (

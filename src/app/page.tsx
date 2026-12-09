@@ -1,5 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
+import { FeatureShowcase } from "@/components/FeatureShowcase";
+import { HeroScroll } from "@/components/HeroScroll";
 import { ObjectTile } from "@/components/ObjectTile";
 import { PhoneStage } from "@/components/PhoneStage";
 import { RevealObserver } from "@/components/RevealObserver";
@@ -22,16 +24,6 @@ const verbs = [
     kind: "update",
     title: "Share",
     body: "Short family updates after each visit, so the news reaches everyone once.",
-  },
-] as const;
-
-const states = [
-  { tone: "needs", label: "Needs someone", body: "Nobody has taken it yet" },
-  { tone: "waiting", label: "Asked Tom · waiting", body: "Sent, not answered" },
-  {
-    tone: "onit",
-    label: "Tom is on it",
-    body: "Accepted, and yours to stop worrying about",
   },
 ] as const;
 
@@ -86,6 +78,7 @@ export default function HomePage() {
     <>
       <SiteHeader current="home" />
       <RevealObserver />
+      <HeroScroll />
       <main id="main">
         <section className="wrap lp-hero" aria-labelledby="hero-title">
           <div className="lp-hero__copy">
@@ -164,77 +157,10 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="wrap lp-feature" id="how" data-reveal>
-          <div className="lp-feature__copy">
-            <p className="lp-eyebrow lp-eyebrow--ask">Requests</p>
-            <h2 className="lp-title">Always know who said yes</h2>
-            <p className="lp-lead">
-              No more wondering whether your brother saw the message. Every
-              request shows where it stands, in words.
-            </p>
-            <ul className="lp-states">
-              {states.map((state) => (
-                <li key={state.label}>
-                  <span className={`lp-chip lp-chip--${state.tone}`}>
-                    {state.label}
-                  </span>
-                  <span>{state.body}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <PhoneStage
-            tone="ask"
-            src="/screens/asked.png"
-            height={1598}
-            alt="A request for a lift to a hearing aid review, showing ‘Asked Tom, waiting’"
-          />
-        </section>
-
-        <section className="wrap lp-feature lp-feature--flip" data-reveal>
-          <div className="lp-feature__copy">
-            <p className="lp-eyebrow lp-eyebrow--people">People</p>
-            <h2 className="lp-title">
-              Let a neighbour help without sharing everything
-            </h2>
-            <p className="lp-lead">
-              Invite someone for a single appointment. They see the time, the
-              place and who to call. Family notes, files and other appointments
-              stay with the family.
-            </p>
-            <p className="lp-lead">
-              Everyone sees exactly what they will and won’t see before they
-              accept.
-            </p>
-          </div>
-          <PhoneStage
-            tone="people"
-            src="/screens/invite.png"
-            height={1350}
-            alt="An invitation showing what a helper will see and won’t see before they accept"
-          />
-        </section>
-
-        <section className="wrap lp-feature" data-reveal>
-          <div className="lp-feature__copy">
-            <p className="lp-eyebrow lp-eyebrow--jean">Their own screen</p>
-            <h2 className="lp-title">
-              A quieter view for the person you’re caring for
-            </h2>
-            <p className="lp-lead">
-              If they’d like one, your parent gets a large, simple screen:
-              what’s happening today, who is coming, and notes from the family.
-            </p>
-            <p className="lp-lead">
-              It’s optional. OurNext works just as well if only you use it.
-            </p>
-          </div>
-          <PhoneStage
-            tone="jean"
-            src="/screens/jean.png"
-            height={1458}
-            alt="A large-type screen greeting Jean, showing today’s district nurse visit and who will be there"
-          />
+        <section className="wrap lp-showcase" id="how" data-reveal>
+          <p className="lp-eyebrow">How it works</p>
+          <h2 className="lp-title">One plan for everyone helping Mum or Dad</h2>
+          <FeatureShowcase />
         </section>
 
         <section className="lp-who" id="who">

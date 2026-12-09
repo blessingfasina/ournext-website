@@ -9,16 +9,6 @@
   color: var(--ink2);
 }
 
-.lp-eyebrow--ask {
-  color: #c2380f;
-}
-.lp-eyebrow--people {
-  color: #c71f58;
-}
-.lp-eyebrow--jean {
-  color: #5b3fe0;
-}
-
 .lp-title {
   margin: 0;
   font-size: clamp(1.875rem, 3.6vw, 2.75rem);
@@ -75,16 +65,6 @@
   background-color: #eaf1ff;
   --dot: #c3d5ff;
 }
-.lp-stage--ask {
-  background-color: #ffefe6;
-}
-.lp-stage--people {
-  background-color: #ffe8ef;
-}
-.lp-stage--jean {
-  background-color: #eeeafe;
-}
-
 .lp-phone {
   width: 300px;
   max-width: 100%;
@@ -190,65 +170,254 @@
   color: var(--ink2);
 }
 
-/* ——— Feature rows ——— */
-.lp-feature {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 3.5rem;
+/* ——— Feature showcase: one phone, five features ——— */
+.lp-showcase {
   padding-top: clamp(4rem, 9vw, 6.5rem);
   scroll-margin-top: 3rem;
 }
 
-.lp-feature__copy {
-  flex: 1 1 25rem;
+.lp-showcase .lp-title {
+  margin-top: 0.75rem;
+  max-width: 40rem;
+}
+
+.sc {
+  --sc-tint: #eaf1ff;
+  --sc-dot: #c3d5ff;
+  --sc-ink: #1f4fd1;
+  --sc-colour: var(--plan);
+  margin-top: 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 2rem;
+  background-color: var(--sc-tint);
+  background-image: radial-gradient(var(--sc-dot) 2.5px, transparent 3px);
+  background-size: 34px 34px;
+  background-position: 17px 17px;
+  transition: background-color 0.5s var(--ease);
+}
+
+.sc[data-tone="ask"] {
+  --sc-tint: #ffefe6;
+  --sc-dot: #ffd2b8;
+  --sc-ink: #b4470a;
+  --sc-colour: var(--ask);
+}
+.sc[data-tone="update"] {
+  --sc-tint: #e6f6ec;
+  --sc-dot: #b9e5ca;
+  --sc-ink: #0e7a48;
+  --sc-colour: var(--update);
+}
+.sc[data-tone="people"] {
+  --sc-tint: #ffe8ef;
+  --sc-dot: #ffc4d5;
+  --sc-ink: #c2185b;
+  --sc-colour: var(--people);
+}
+.sc[data-tone="jean"] {
+  --sc-tint: #eeeafe;
+  --sc-dot: #d3cafd;
+  --sc-ink: #5a3fd8;
+  --sc-colour: var(--jean);
+}
+
+.sc__list {
+  flex: 1 1 22rem;
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
+  padding: 0.5rem;
+  border-radius: 1.5rem;
+  background: var(--paper);
+  box-shadow: 0 1px 2px rgb(17 18 20 / 0.06);
 }
 
-@media (min-width: 900px) {
-  .lp-feature--flip {
-    flex-direction: row-reverse;
-  }
-}
-
-.lp-states {
+.sc__list ul {
   list-style: none;
-  margin: 0.5rem 0 0;
+  margin: 0;
   padding: 0;
+}
+
+.sc__list li {
+  border-bottom: 1px solid var(--line);
+}
+
+.sc__list li > button {
+  width: 100%;
+  display: flex;
+  gap: 0.875rem;
+  align-items: center;
+  padding: 1rem;
+  border: 0;
+  border-radius: 1rem;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.sc__list li > button:hover {
+  background: var(--panel);
+}
+
+/* Closed items show grey tiles; the open one takes its colour. */
+.sc__list li:not(.is-open) .tile {
+  background: #c9cbd1;
+}
+
+.sc__list .tile {
+  transition: background-color 0.3s var(--ease);
+}
+
+.sc__text {
+  flex: 1;
+  min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.125rem;
 }
 
-.lp-states li {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 0.875rem;
+.sc__label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   color: var(--ink2);
 }
 
-.lp-chip {
-  padding: 0.4375rem 0.875rem;
-  border-radius: 999px;
-  font-size: 0.9375rem;
-  font-weight: 600;
+.is-open .sc__label {
+  color: var(--sc-ink);
 }
 
-.lp-chip--needs {
-  background: #fff1ec;
-  color: #c2380f;
+.sc__title {
+  font-size: 1.1875rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
 }
-.lp-chip--waiting {
-  background: #fff6e5;
-  color: #8f5600;
+
+.sc__body {
+  padding: 0 1rem 1.125rem calc(1rem + 2.45rem + 0.875rem);
 }
-.lp-chip--onit {
-  background: #e9f7ef;
-  color: #0b7a43;
+
+.sc__body p {
+  margin: 0;
+  color: var(--ink2);
+}
+
+.sc__bar {
+  display: block;
+  height: 3px;
+  margin-top: 0.875rem;
+  border-radius: 3px;
+  background: var(--panel);
+  overflow: hidden;
+}
+
+.sc__bar > span {
+  display: block;
+  height: 100%;
+  background: var(--sc-colour);
+  transform-origin: 0 50%;
+  animation: sc-fill 5s linear forwards;
+}
+
+.sc__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1rem 0.5rem;
+  font-size: 0.8125rem;
+  color: var(--ink2);
+}
+
+.sc__pause {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--panel);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.sc__pause:hover {
+  background: var(--panel2);
+}
+
+.sc__pause svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.sc__stage {
+  flex: 1 1 22rem;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 0;
+}
+
+.sc__phone {
+  position: relative;
+  width: 300px;
+  max-width: 100%;
+  height: 600px;
+  border: 9px solid var(--ink);
+  border-radius: 48px;
+  overflow: hidden;
+  background: var(--paper);
+  box-shadow: 0 30px 60px -20px rgb(17 18 20 / 0.35);
+}
+
+.sc__slide {
+  position: absolute;
+  inset: 0;
+  background: var(--paper);
+  opacity: 0;
+}
+
+.sc__slide.is-active {
+  opacity: 1;
+}
+
+.sc__slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* On phones the screen comes first, so it's in view when it changes. */
+@media (max-width: 47.99rem) {
+  .sc__stage {
+    order: -1;
+    padding: 1rem 0 0;
+  }
+
+  .sc__phone {
+    height: 520px;
+  }
+}
+
+@keyframes sc-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
 }
 
 /* ——— Who it's for ——— */
@@ -546,41 +715,40 @@
     transform: none;
   }
 
-  [data-reveal] > :nth-child(2),
-  .lp-states li:nth-child(2) {
+  [data-reveal] > :nth-child(2) {
     --i: 1;
   }
-  [data-reveal] > :nth-child(3),
-  .lp-states li:nth-child(3) {
+  [data-reveal] > :nth-child(3) {
     --i: 2;
   }
   [data-reveal] > :nth-child(4) {
     --i: 3;
   }
 
-  /* Phones slide up out of the grey stage. */
-  .reveal-on [data-reveal] .lp-phone {
-    transform: translateY(4rem);
-    transition: transform 0.9s var(--ease) 0.15s;
+  /* The hero phone sits low and slightly large, then rises as you scroll. */
+  .lp-hero .lp-phone {
+    transform-origin: 50% 0;
+    translate: 0 calc((1 - var(--hero-p, 1)) * 7rem);
+    scale: calc(1.08 - 0.08 * var(--hero-p, 1));
   }
 
-  .reveal-on [data-reveal].is-in .lp-phone {
-    transform: none;
-  }
-
-  /* Needs someone, then asked, then on it: the request's journey. */
-  .reveal-on [data-reveal] .lp-states li {
-    opacity: 0;
-    transform: translateX(-0.75rem);
-    transition:
-      opacity 0.5s var(--ease),
-      transform 0.5s var(--ease);
-    transition-delay: calc(0.4s + var(--i, 0) * 0.35s);
-  }
-
-  .reveal-on [data-reveal].is-in .lp-states li {
+  /* The next screen slides up into the phone; the last one slides out. */
+  .sc__slide {
     opacity: 1;
+    transform: translateY(100%);
+  }
+
+  .sc__slide.is-active,
+  .sc__slide.is-prev {
+    transition: transform 0.7s var(--ease);
+  }
+
+  .sc__slide.is-active {
     transform: none;
+  }
+
+  .sc__slide.is-prev {
+    transform: translateY(-100%);
   }
 
   /* Photos settle in with a slight zoom. */
