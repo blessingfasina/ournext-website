@@ -8,7 +8,7 @@ export const privacyMeta = {
   title: "Privacy notice",
   description:
     "How OurNext collects and uses account and care space information.",
-  updated: "12 November 2026",
+  updated: "30 December 2026",
 };
 
 export const privacySections: LegalSection[] = [
@@ -23,8 +23,10 @@ export const privacySections: LegalSection[] = [
     bullets: [
       "Account — email address and authentication details (password or a sign-in provider such as Google or Apple).",
       "Care space content — names you choose for a care space, appointments, contacts, requests for help, family updates, membership and invitation details, and files you upload.",
+      "Ask OurNext — when you ask the care assistant a question, your prompt and the relevant care space summary are processed by our AI provider solely to generate your reply and are not used to train public models.",
       "Device — optional push notification tokens so we can send alerts you turn on.",
-      "Purchases — if you subscribe to OurNext Plus, store and RevenueCat process the payment; we store an entitlement for your account.",
+      "Purchases — if you subscribe to OurNext Plus, Apple, Google, and RevenueCat process the payment; we store an entitlement for your account.",
+      "Diagnostics & analytics — crash reports and anonymous feature usage counts via Firebase Crashlytics and Firebase Analytics so we can fix bugs and improve reliability. We do not log care content, names, or email addresses to analytics, and we disable all advertising and cross-app tracking signals.",
     ],
   },
   {
@@ -42,7 +44,7 @@ export const privacySections: LegalSection[] = [
   {
     heading: "Where it is stored",
     paragraphs: [
-      "Data is stored with our providers (currently Supabase for accounts and database storage, and optionally Firebase Cloud Messaging for push). Servers may be outside the UK; we use providers that support appropriate safeguards for UK users.",
+      "Data is stored with our infrastructure providers (Supabase for accounts, database, and file storage; Firebase Cloud Messaging for optional push notifications). Servers may be located outside your country of residence; we use providers that maintain appropriate data protection safeguards.",
     ],
   },
   {
@@ -54,7 +56,7 @@ export const privacySections: LegalSection[] = [
   {
     heading: "Your choices",
     bullets: [
-      "Download a copy of your account export from Account settings (where available).",
+      "Download a copy of your account export from Account settings.",
       "Delete your account from Account settings.",
       "Turn notification preferences off in the app.",
       "Leave a care space or ask an owner to remove access.",
@@ -68,23 +70,21 @@ export const privacySections: LegalSection[] = [
   },
   {
     heading: "Contact",
-    paragraphs: [
-      "Questions about this notice: privacy@ournext.uk (update this address when the mailbox is live).",
-    ],
+    paragraphs: ["Questions about this notice: privacy@ournext.uk."],
   },
 ];
 
 export const termsMeta = {
   title: "Terms of use",
   description: "Terms of use for the OurNext family care coordination app.",
-  updated: "12 November 2026",
+  updated: "30 December 2026",
 };
 
 export const termsSections: LegalSection[] = [
   {
     heading: "The service",
     paragraphs: [
-      "OurNext is a family coordination app. It helps people organise appointments, requests for help, updates and private files for someone they look after. It is not a medical device, NHS service, or clinical advice tool. In a medical emergency call 999. For urgent but non-emergency health advice in the UK, use NHS 111.",
+      "OurNext is a family coordination app. It helps people organise appointments, requests for help, updates and private files for someone they look after. It is not a medical device, health service, or clinical advice tool. In a medical emergency, call your local emergency services immediately (999 in the UK, 911 in the US and Canada, 000 in Australia). For urgent but non-emergency health advice, contact a doctor, pharmacist, or your local urgent care line (such as NHS 111 in the UK).",
     ],
   },
   {
@@ -114,13 +114,13 @@ export const termsSections: LegalSection[] = [
   {
     heading: "Availability",
     paragraphs: [
-      "We aim for reliable service but do not guarantee uninterrupted access. Features labelled as needing further work in development builds may not appear in production.",
+      "We aim for reliable service but do not guarantee uninterrupted access. We may update, improve, or discontinue features over time.",
     ],
   },
   {
     heading: "Liability",
     paragraphs: [
-      "To the extent permitted by law, OurNext is provided as-is for family organisation. We are not responsible for clinical decisions, missed appointments, or care outcomes. Nothing in these terms limits rights you have as a consumer that cannot be excluded under UK law.",
+      "To the extent permitted by law, OurNext is provided as-is for family organisation. We are not responsible for clinical decisions, missed appointments, or care outcomes. Nothing in these terms limits rights you have as a consumer that cannot be excluded under applicable law.",
     ],
   },
   {
@@ -131,8 +131,6 @@ export const termsSections: LegalSection[] = [
   },
   {
     heading: "Contact",
-    paragraphs: [
-      "support@ournext.uk (update this address when the mailbox is live).",
-    ],
+    paragraphs: ["Questions about these terms: support@ournext.uk."],
   },
 ];

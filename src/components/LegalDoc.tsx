@@ -40,7 +40,7 @@ export function LegalDoc({
   updated: string;
   sections: LegalSection[];
   /** Soft card colour: blue for privacy, violet for terms. */
-  tone: "plan" | "jean";
+  tone: "plan" | "recipient";
 }) {
   return (
     <>
@@ -48,10 +48,6 @@ export function LegalDoc({
         <p className="page-hero__eyebrow">Legal</p>
         <h1>{title}</h1>
         <p className="meta">OurNext · Last updated {updated}</p>
-        <p className="notice">
-          This is a product-accurate draft for the OurNext app. It is not legal
-          advice. Have it reviewed by a qualified adviser before public launch.
-        </p>
       </header>
       <article className={`prose legal-card legal-card--${tone}`}>
         {sections.map((section, index) => (
