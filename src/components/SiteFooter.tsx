@@ -10,7 +10,7 @@ export function SiteFooter() {
           <Link href="/privacy">Privacy</Link>
           <Link href="/terms">Terms</Link>
           <Link href="/support">Support</Link>
-          <a href="mailto:support@ournext.uk">support@ournext.uk</a>
+          <a href="mailto:support@joinournext.com">support@joinournext.com</a>
         </nav>
       </div>
     </footer>

@@ -70,7 +70,7 @@ export const privacySections: LegalSection[] = [
   },
   {
     heading: "Contact",
-    paragraphs: ["Questions about this notice: privacy@ournext.uk."],
+    paragraphs: ["Questions about this notice: privacy@joinournext.com."],
   },
 ];
 
@@ -131,6 +131,6 @@ export const termsSections: LegalSection[] = [
   },
   {
     heading: "Contact",
-    paragraphs: ["Questions about these terms: support@ournext.uk."],
+    paragraphs: ["Questions about these terms: support@joinournext.com."],
   },
 ];

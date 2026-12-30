@@ -7,7 +7,7 @@ import "./globals.css";
 import "./site.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://ournext.uk"),
+  metadataBase: new URL("https://joinournext.com"),
   title: {
     default: "OurNext — Shared care, quietly organised",
     template: "%s — OurNext",

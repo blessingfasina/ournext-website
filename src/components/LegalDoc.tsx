@@ -1,7 +1,7 @@
 import type { LegalSection } from "@/content/legal";
 
 function enrichLinks(text: string) {
-  const mail = /(privacy|support)@ournext\.uk/g;
+  const mail = /(privacy|support)@(joinournext\.com|ournext\.uk)/g;
   const parts: (string | { href: string; label: string })[] = [];
   let last = 0;
   let match: RegExpExecArray | null;

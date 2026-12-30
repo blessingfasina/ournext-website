@@ -58,8 +58,8 @@ export default function SupportPage() {
             <Link href="/#early">Get early access</Link>
           </section>
 
-          <section className="help-card help-card--jean">
-            <span className="tile tile--sm tile--jean">
+          <section className="help-card help-card--recipient">
+            <span className="tile tile--sm tile--recipient">
               <Icon>
                 <circle cx="12" cy="8" r="3.5" />
                 <path d="M5 20c.9-3.4 3.7-5 7-5s6.1 1.6 7 5" />
@@ -108,11 +108,11 @@ export default function SupportPage() {
             <h2>Contact us</h2>
             <p>
               Help with the app:{" "}
-              <a href="mailto:support@ournext.uk">support@ournext.uk</a>
+              <a href="mailto:support@joinournext.com">support@joinournext.com</a>
             </p>
             <p>
               Questions about your data:{" "}
-              <a href="mailto:privacy@ournext.uk">privacy@ournext.uk</a>
+              <a href="mailto:privacy@joinournext.com">privacy@joinournext.com</a>
             </p>
           </section>
         </div>
