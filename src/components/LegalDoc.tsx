@@ -40,7 +40,7 @@ export function LegalDoc({
   updated: string;
   sections: LegalSection[];
   /** Soft card colour: blue for privacy, violet for terms. */
-  tone: "plan" | "recipient";
+  tone: "plan" | "recipient" | "jean";
 }) {
   return (
     <>
