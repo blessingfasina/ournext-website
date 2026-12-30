@@ -6,7 +6,7 @@ export type TileKind =
   | "people"
   | "update"
   | "files"
-  | "jean";
+  | "recipient";
 
 const icons: Record<TileKind, ReactNode> = {
   plan: (
@@ -77,7 +77,7 @@ const icons: Record<TileKind, ReactNode> = {
       <path d="M3.5 7a2 2 0 0 1 2-2h4l2 2.5h7a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z" />
     </svg>
   ),
-  jean: (
+  recipient: (
     <svg
       viewBox="0 0 24 24"
       fill="none"

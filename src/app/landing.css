@@ -217,11 +217,11 @@
   --sc-ink: #c2185b;
   --sc-colour: var(--people);
 }
-.sc[data-tone="jean"] {
+.sc[data-tone="recipient"] {
   --sc-tint: #eeeafe;
   --sc-dot: #d3cafd;
   --sc-ink: #5a3fd8;
-  --sc-colour: var(--jean);
+  --sc-colour: var(--recipient);
 }
 
 .sc__list {
@@ -469,7 +469,7 @@
   background: var(--paper);
 }
 
-.lp-roles li[data-tone="jean"] {
+.lp-roles li[data-tone="recipient"] {
   background: #eeeafe;
 }
 .lp-roles li[data-tone="plan"] {

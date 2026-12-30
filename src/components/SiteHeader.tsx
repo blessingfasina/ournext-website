@@ -33,16 +33,17 @@ export function SiteHeader({ current }: { current?: NavKey }) {
         <Link
           className="brand"
           href="/"
+          aria-label="OurNext home"
           aria-current={current === "home" ? "page" : undefined}
         >
           <Image
-            className="brand__mark"
-            src="/app-icon.png"
-            width={28}
+            className="brand__lockup"
+            src="/ournext-logo.svg"
+            width={116}
             height={28}
-            alt=""
+            alt="OurNext"
+            priority
           />
-          OurNext
         </Link>
         <nav className="nav" aria-label="Primary">
           {links.map((link) => (

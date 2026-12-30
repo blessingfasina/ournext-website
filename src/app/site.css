@@ -14,7 +14,7 @@
   --update: #12985a;
   --people: #e8336d;
   --files: #1a7fd4;
-  --jean: #7357f6;
+  --recipient: #7357f6;
   --onit: #1b6b45;
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
   --max: 70rem;
@@ -124,6 +124,11 @@ a:hover {
   width: 1.65rem;
   height: 1.65rem;
   border-radius: 0.45rem;
+}
+
+.brand__lockup {
+  height: 1.75rem;
+  width: auto;
 }
 
 .nav {
@@ -298,8 +303,8 @@ a:hover {
 .tile--files {
   background: var(--files);
 }
-.tile--jean {
-  background: var(--jean);
+.tile--recipient {
+  background: var(--recipient);
 }
 
 .mono {
@@ -391,7 +396,7 @@ a:hover {
 .help-card--plan {
   background: #eaf1ff;
 }
-.help-card--jean {
+.help-card--recipient {
   background: #eeeafe;
 }
 .help-card--people {
@@ -480,7 +485,7 @@ a:hover {
   background: #eaf1ff;
 }
 
-.legal-card--jean {
+.legal-card--recipient {
   background: #eeeafe;
 }
 

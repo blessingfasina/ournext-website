@@ -29,25 +29,25 @@ const verbs = [
 
 const roles = [
   {
-    initials: "HP",
-    tone: "jean",
+    initials: "YO",
+    tone: "recipient",
     title: "The one who organises",
     body: "Keep the whole plan in one place and stop being the only person who knows.",
   },
   {
-    initials: "TP",
+    initials: "FM",
     tone: "plan",
     title: "Brothers and sisters",
     body: "See what’s coming up and pick up a request when nobody else has.",
   },
   {
-    initials: "DM",
+    initials: "HL",
     tone: "ask",
     title: "A neighbour or friend",
     body: "Get just the details for the lift or errand you’ve agreed to. Nothing else.",
   },
   {
-    initials: "JP",
+    initials: "MD",
     tone: "update",
     title: "Mum or Dad",
     body: "A calm, large-type screen showing today and who’s coming, if they want it.",
@@ -57,7 +57,7 @@ const roles = [
 const trust = [
   {
     title: "You choose who sees what",
-    body: "Family, editor, viewer or helper. Change or remove access at any time.",
+    body: "Owner, editor, viewer, helper or the person you care for. Change or remove access at any time.",
   },
   {
     title: "Helpers see logistics only",

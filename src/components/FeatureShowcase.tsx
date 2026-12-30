@@ -31,7 +31,7 @@ const features: Feature[] = [
     body: "Ask one person for a lift or a form. Each request says where it stands: needs someone, waiting, or on it.",
     src: "/screens/asked.png",
     height: 1598,
-    alt: "A request for a lift to a hearing aid review, showing ‘Asked Tom, waiting’",
+    alt: "A request for a lift to a hearing aid review, showing ‘Asked, waiting’",
   },
   {
     kind: "update",
@@ -40,7 +40,7 @@ const features: Feature[] = [
     body: "A short note after each visit reaches the whole family, and your parent too if you choose.",
     src: "/screens/updates.png",
     height: 1162,
-    alt: "Family updates from Kate and Helen after their visits",
+    alt: "Family updates shared after recent visits",
   },
   {
     kind: "people",
@@ -52,13 +52,13 @@ const features: Feature[] = [
     alt: "People list showing family members and a helper who sees one appointment",
   },
   {
-    kind: "jean",
+    kind: "recipient",
     label: "Their own screen",
     title: "A quieter view for your parent",
     body: "Large type showing what’s happening today and who is coming. Optional, if they’d like it.",
-    src: "/screens/jean.png",
+    src: "/screens/recipient.png",
     height: 1458,
-    alt: "A large-type screen greeting Jean, showing today’s district nurse visit and who will be there",
+    alt: "A large-type screen for the person being cared for, showing today’s district nurse visit and who will be there",
   },
 ];
 

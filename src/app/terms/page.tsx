@@ -16,7 +16,7 @@ export default function TermsPage() {
         <LegalDoc
           title={termsMeta.title}
           updated={termsMeta.updated}
-          tone="jean"
+          tone="recipient"
           sections={termsSections}
         />
       </main>

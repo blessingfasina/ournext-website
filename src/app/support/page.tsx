@@ -118,10 +118,14 @@ export default function SupportPage() {
         </div>
 
         <section className="help-emergency">
-          <h2>In an emergency, call 999</h2>
+          <h2>In an emergency, call your local emergency number</h2>
           <p>
-            OurNext is not a medical service. For urgent health advice that
-            isn’t an emergency, call NHS 111.
+            OurNext is not a medical service and does not offer medical advice.
+            In an emergency, call <strong>999</strong> (UK),{" "}
+            <strong>911</strong> (US/Canada), <strong>000</strong> (Australia),
+            or your local emergency number. For urgent non-emergency advice,
+            contact your local urgent care line (such as NHS 111 in the UK) or a
+            clinician.
           </p>
         </section>
       </main>
