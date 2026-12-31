@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3XZ5CHF7A4.com.geniuscreatives.ournext"],
+        "components": [
+          {
+            "/": "/invite/*",
+            "comment": "Open OurNext care space invitations directly in the iOS app"
+          },
+          {
+            "/": "/invite",
+            "comment": "Open OurNext invite landing path in the iOS app"
+          }
+        ]
+      }
+    ]
+  }
+}
